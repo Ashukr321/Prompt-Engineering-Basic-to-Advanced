@@ -1,0 +1,37 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Complete Prompt Engineering: Basic to Advanced">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0a0a0f"/>
+      <stop offset="1" stop-color="#1b0a33"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6B21A8"/>
+      <stop offset="1" stop-color="#A855F7"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="150" cy="150" r="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#A855F7" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="300" fill="url(#bg)"/>
+  <circle cx="150" cy="150" r="180" fill="url(#glow)"/>
+
+  <!-- speech-bubble + asterisk mark -->
+  <g stroke="#A855F7" stroke-width="3" fill="rgba(255,255,255,0.05)">
+    <path d="M 70 80 h 160 a 14 14 0 0 1 14 14 v 90 a 14 14 0 0 1 -14 14 H 140 l -14 26 -6 -26 H 70 a 14 14 0 0 1 -14 -14 V 94 a 14 14 0 0 1 14 -14 Z"/>
+  </g>
+  <g stroke="#A855F7" stroke-width="4" stroke-linecap="round">
+    <line x1="150" y1="123" x2="150" y2="163"/>
+    <line x1="126" y1="129" x2="174" y2="157"/>
+    <line x1="174" y1="129" x2="126" y2="157"/>
+  </g>
+
+  <!-- title -->
+  <text x="340" y="118" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700" fill="#FFFFFF">COMPLETE PROMPT</text>
+  <text x="340" y="176" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700" fill="#FFFFFF">ENGINEERING</text>
+  <text x="340" y="214" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="600" fill="#A855F7">Basic to Advanced</text>
+  <text x="340" y="248" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#B9B9C6">Zero-Shot &#8594; Chain-of-Thought &#8594; Agentic Patterns &#8594; Claude Code Skills</text>
+
+  <rect x="0" y="294" width="1200" height="6" fill="url(#bar)"/>
+</svg>
